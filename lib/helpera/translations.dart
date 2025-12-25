@@ -1,0 +1,51 @@
+import 'package:get/get.dart';
+
+class AppTranslations extends Translations {
+  @override
+  Map<String, Map<String, String>> get keys => {
+    'en_US': {
+      'tasks': 'Tasks',
+      'all': 'All',
+      'completed': 'Completed',
+      'pending': 'Pending',
+      'no_tasks': 'No tasks yet',
+      'add_task': 'Add Task',
+      'title': 'Title',
+      'description': 'Description',
+      'category': 'Category',
+      'no_category': 'No Category',
+      'add_new_category': 'Add New Category',
+      'save': 'Save',
+      'cancel': 'Cancel',
+      'settings': 'Settings',
+      'theme': 'Theme',
+      'light_mode': 'Light Mode',
+      'language': 'Language',
+      'english': 'English',
+      'arabic': 'العربية',
+      'name': 'Name',
+    },
+    'ar_SA': {
+      'tasks': 'المهام',
+      'all': 'الكل',
+      'completed': 'مكتملة',
+      'pending': 'قيد الانتظار',
+      'no_tasks': 'لا توجد مهام',
+      'add_task': 'إضافة مهمة',
+      'title': 'العنوان',
+      'description': 'الوصف',
+      'category': 'التصنيف',
+      'no_category': 'بدون تصنيف',
+      'add_new_category': 'إضافة تصنيف جديد',
+      'save': 'حفظ',
+      'cancel': 'إلغاء',
+      'settings': 'الإعدادات',
+      'theme': 'المظهر',
+      'light_mode': 'الوضع الفاتح',
+      'language': 'اللغة',
+      'english': 'English',
+      'arabic': 'العربية',
+      'name': 'الاسم',
+    },
+  };
+}
